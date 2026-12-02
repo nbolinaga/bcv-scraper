@@ -1,8 +1,8 @@
 {
-  "fecha_valor": "2026-12-01",
-  "fecha_operacion": "2026-11-30",
+  "fecha_valor": "2026-12-02",
+  "fecha_operacion": "2026-12-01",
   "moneda": "DOP",
-  "compra": 15.29560085,
-  "venta": 15.33393569,
-  "updated_at": "2026-12-01T12:04:42+00:00"
+  "compra": 15.31975916,
+  "venta": 15.35815455,
+  "updated_at": "2026-12-02T16:55:23+00:00"
 }

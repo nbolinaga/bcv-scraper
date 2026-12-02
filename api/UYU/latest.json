@@ -1,8 +1,8 @@
 {
-  "fecha_valor": "2026-12-01",
-  "fecha_operacion": "2026-11-30",
+  "fecha_valor": "2026-12-02",
+  "fecha_operacion": "2026-12-01",
   "moneda": "UYU",
-  "compra": 22.84190264,
-  "venta": 22.89915051,
-  "updated_at": "2026-12-01T12:04:42+00:00"
+  "compra": 22.79708179,
+  "venta": 22.85421734,
+  "updated_at": "2026-12-02T16:55:23+00:00"
 }

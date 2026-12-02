@@ -1,8 +1,8 @@
 {
-  "fecha_valor": "2026-12-01",
-  "fecha_operacion": "2026-11-30",
+  "fecha_valor": "2026-12-02",
+  "fecha_operacion": "2026-12-01",
   "moneda": "RUB",
-  "compra": 11.26562697,
-  "venta": 11.29386162,
-  "updated_at": "2026-12-01T12:04:42+00:00"
+  "compra": 11.23029573,
+  "venta": 11.25844184,
+  "updated_at": "2026-12-02T16:55:23+00:00"
 }

@@ -1,8 +1,8 @@
 {
-  "fecha_valor": "2026-12-01",
-  "fecha_operacion": "2026-11-30",
+  "fecha_valor": "2026-12-02",
+  "fecha_operacion": "2026-12-01",
   "moneda": "CUC",
-  "compra": 927.678192,
-  "venta": 930.0032,
-  "updated_at": "2026-12-01T12:04:42+00:00"
+  "compra": 929.756184,
+  "venta": 932.0864,
+  "updated_at": "2026-12-02T16:55:23+00:00"
 }

@@ -1,8 +1,8 @@
 {
-  "fecha_valor": "2026-12-02",
-  "fecha_operacion": "2026-12-01",
+  "fecha_valor": "2026-12-04",
+  "fecha_operacion": "2026-12-03",
   "moneda": "CLP",
-  "compra": 0.90410667,
-  "venta": 0.9063726,
-  "updated_at": "2026-12-02T18:25:27+00:00"
+  "compra": 0.9093013,
+  "venta": 0.91158026,
+  "updated_at": "2026-12-03T21:03:31+00:00"
 }

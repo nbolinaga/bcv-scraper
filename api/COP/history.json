@@ -1,8 +1,22 @@
 {
   "moneda": "COP",
-  "updated_at": "2026-12-02T18:25:27+00:00",
-  "count": 1608,
+  "updated_at": "2026-12-03T21:03:31+00:00",
+  "count": 1610,
   "data": [
+    {
+      "fecha_valor": "2026-12-04",
+      "fecha_operacion": "2026-12-03",
+      "moneda": "COP",
+      "compra": 0.26690975,
+      "venta": 0.2675787
+    },
+    {
+      "fecha_valor": "2026-12-03",
+      "fecha_operacion": "2026-12-02",
+      "moneda": "COP",
+      "compra": 0.26939921,
+      "venta": 0.2700744
+    },
     {
       "fecha_valor": "2026-12-02",
       "fecha_operacion": "2026-12-01",

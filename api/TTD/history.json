@@ -1,8 +1,22 @@
 {
   "moneda": "TTD",
-  "updated_at": "2026-12-02T18:25:27+00:00",
-  "count": 1608,
+  "updated_at": "2026-12-03T21:03:31+00:00",
+  "count": 1610,
   "data": [
+    {
+      "fecha_valor": "2026-12-04",
+      "fecha_operacion": "2026-12-03",
+      "moneda": "TTD",
+      "compra": 138.62748581,
+      "venta": 138.97492312
+    },
+    {
+      "fecha_valor": "2026-12-03",
+      "fecha_operacion": "2026-12-02",
+      "moneda": "TTD",
+      "compra": 138.32836024,
+      "venta": 138.67504786
+    },
     {
       "fecha_valor": "2026-12-02",
       "fecha_operacion": "2026-12-01",

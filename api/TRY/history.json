@@ -1,8 +1,22 @@
 {
   "moneda": "TRY",
-  "updated_at": "2026-12-02T18:25:27+00:00",
-  "count": 1608,
+  "updated_at": "2026-12-03T21:03:31+00:00",
+  "count": 1610,
   "data": [
+    {
+      "fecha_valor": "2026-12-04",
+      "fecha_operacion": "2026-12-03",
+      "moneda": "TRY",
+      "compra": 18.33786917,
+      "venta": 18.38382875
+    },
+    {
+      "fecha_valor": "2026-12-03",
+      "fecha_operacion": "2026-12-02",
+      "moneda": "TRY",
+      "compra": 18.32537485,
+      "venta": 18.3713031
+    },
     {
       "fecha_valor": "2026-12-02",
       "fecha_operacion": "2026-12-01",

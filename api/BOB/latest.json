@@ -1,8 +1,8 @@
 {
-  "fecha_valor": "2026-12-02",
-  "fecha_operacion": "2026-12-01",
+  "fecha_valor": "2026-12-04",
+  "fecha_operacion": "2026-12-03",
   "moneda": "BOB",
-  "compra": 78.39428195,
-  "venta": 78.59075885,
-  "updated_at": "2026-12-02T18:25:27+00:00"
+  "compra": 77.89175251,
+  "venta": 78.08696994,
+  "updated_at": "2026-12-03T21:03:31+00:00"
 }

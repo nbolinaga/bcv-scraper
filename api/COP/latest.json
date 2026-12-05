@@ -1,8 +1,8 @@
 {
-  "fecha_valor": "2026-12-04",
-  "fecha_operacion": "2026-12-03",
+  "fecha_valor": "2026-12-07",
+  "fecha_operacion": "2026-12-04",
   "moneda": "COP",
-  "compra": 0.26690975,
-  "venta": 0.2675787,
-  "updated_at": "2026-12-04T11:38:19+00:00"
+  "compra": 0.26485493,
+  "venta": 0.26551872,
+  "updated_at": "2026-12-05T02:57:55+00:00"
 }

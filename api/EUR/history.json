@@ -1,8 +1,15 @@
 {
   "moneda": "EUR",
-  "updated_at": "2026-12-04T11:38:19+00:00",
-  "count": 1610,
+  "updated_at": "2026-12-05T02:57:55+00:00",
+  "count": 1611,
   "data": [
+    {
+      "fecha_valor": "2026-12-07",
+      "fecha_operacion": "2026-12-04",
+      "moneda": "EUR",
+      "compra": 1010.7212374,
+      "venta": 1013.25437333
+    },
     {
       "fecha_valor": "2026-12-04",
       "fecha_operacion": "2026-12-03",

@@ -1,8 +1,8 @@
 {
-  "fecha_valor": "2026-12-04",
-  "fecha_operacion": "2026-12-03",
+  "fecha_valor": "2026-12-07",
+  "fecha_operacion": "2026-12-04",
   "moneda": "INR",
-  "compra": 10.04741041,
-  "venta": 10.07259189,
-  "updated_at": "2026-12-04T11:38:19+00:00"
+  "compra": 10.04636894,
+  "venta": 10.07154781,
+  "updated_at": "2026-12-05T02:57:55+00:00"
 }

@@ -1,8 +1,15 @@
 {
   "moneda": "CLP",
-  "updated_at": "2026-12-09T07:52:16+00:00",
-  "count": 1613,
+  "updated_at": "2026-12-10T09:51:19+00:00",
+  "count": 1614,
   "data": [
+    {
+      "fecha_valor": "2026-12-10",
+      "fecha_operacion": "2026-12-09",
+      "moneda": "CLP",
+      "compra": 0.91667909,
+      "venta": 0.91897653
+    },
     {
       "fecha_valor": "2026-12-09",
       "fecha_operacion": "2026-12-08",

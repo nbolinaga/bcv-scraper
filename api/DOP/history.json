@@ -1,8 +1,15 @@
 {
   "moneda": "DOP",
-  "updated_at": "2026-12-10T11:29:46+00:00",
-  "count": 1614,
+  "updated_at": "2026-12-11T10:59:26+00:00",
+  "count": 1615,
   "data": [
+    {
+      "fecha_valor": "2026-12-11",
+      "fecha_operacion": "2026-12-10",
+      "moneda": "DOP",
+      "compra": 15.23784341,
+      "venta": 15.2760335
+    },
     {
       "fecha_valor": "2026-12-10",
       "fecha_operacion": "2026-12-09",

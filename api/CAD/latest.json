@@ -1,8 +1,8 @@
 {
-  "fecha_valor": "2026-12-10",
-  "fecha_operacion": "2026-12-09",
+  "fecha_valor": "2026-12-11",
+  "fecha_operacion": "2026-12-10",
   "moneda": "CAD",
-  "compra": 655.70921561,
-  "venta": 657.3525971,
-  "updated_at": "2026-12-10T11:29:46+00:00"
+  "compra": 651.75428259,
+  "venta": 653.38775197,
+  "updated_at": "2026-12-11T10:59:26+00:00"
 }

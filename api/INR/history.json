@@ -1,8 +1,15 @@
 {
   "moneda": "INR",
-  "updated_at": "2026-12-15T16:57:26+00:00",
-  "count": 1616,
+  "updated_at": "2026-12-16T09:33:17+00:00",
+  "count": 1617,
   "data": [
+    {
+      "fecha_valor": "2026-12-16",
+      "fecha_operacion": "2026-12-15",
+      "moneda": "INR",
+      "compra": 10.1914113,
+      "venta": 10.21695368
+    },
     {
       "fecha_valor": "2026-12-15",
       "fecha_operacion": "2026-12-11",

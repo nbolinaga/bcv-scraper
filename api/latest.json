@@ -1,153 +1,153 @@
 {
-  "updated_at": "2026-12-15T16:57:26+00:00",
+  "updated_at": "2026-12-16T09:33:17+00:00",
   "source": "https://www.bcv.org.ve/estadisticas/tipo-cambio-de-referencia-smc",
   "monedas": {
     "EUR": {
-      "fecha_valor": "2026-12-15",
-      "fecha_operacion": "2026-12-11",
+      "fecha_valor": "2026-12-16",
+      "fecha_operacion": "2026-12-15",
       "moneda": "EUR",
-      "compra": 1011.05191799,
-      "venta": 1013.58588269
+      "compra": 1007.18651499,
+      "venta": 1009.71079197
     },
     "CNY": {
-      "fecha_valor": "2026-12-15",
-      "fecha_operacion": "2026-12-11",
+      "fecha_valor": "2026-12-16",
+      "fecha_operacion": "2026-12-15",
       "moneda": "CNY",
-      "compra": 140.29867887,
-      "venta": 140.65030463
+      "compra": 139.92596413,
+      "venta": 140.27665577
     },
     "TRY": {
-      "fecha_valor": "2026-12-15",
-      "fecha_operacion": "2026-12-11",
+      "fecha_valor": "2026-12-16",
+      "fecha_operacion": "2026-12-15",
       "moneda": "TRY",
-      "compra": 18.30254371,
-      "venta": 18.34841475
+      "compra": 18.28956427,
+      "venta": 18.33540278
     },
     "RUB": {
-      "fecha_valor": "2026-12-15",
-      "fecha_operacion": "2026-12-11",
+      "fecha_valor": "2026-12-16",
+      "fecha_operacion": "2026-12-15",
       "moneda": "RUB",
-      "compra": 11.32227458,
-      "venta": 11.35065121
+      "compra": 11.27059734,
+      "venta": 11.29884445
     },
     "USD": {
-      "fecha_valor": "2026-12-15",
-      "fecha_operacion": "2026-12-11",
+      "fecha_valor": "2026-12-16",
+      "fecha_operacion": "2026-12-15",
       "moneda": "USD",
-      "compra": 937.20920475,
-      "venta": 939.5581
+      "compra": 937.4060115,
+      "venta": 939.7554
     },
     "CAD": {
-      "fecha_valor": "2026-12-15",
-      "fecha_operacion": "2026-12-11",
+      "fecha_valor": "2026-12-16",
+      "fecha_operacion": "2026-12-15",
       "moneda": "CAD",
-      "compra": 651.84465269,
-      "venta": 653.47834856
+      "compra": 650.57882092,
+      "venta": 652.20934428
     },
     "INR": {
-      "fecha_valor": "2026-12-15",
-      "fecha_operacion": "2026-12-11",
+      "fecha_valor": "2026-12-16",
+      "fecha_operacion": "2026-12-15",
       "moneda": "INR",
-      "compra": 10.15196608,
-      "venta": 10.1774096
+      "compra": 10.1914113,
+      "venta": 10.21695368
     },
     "JPY": {
-      "fecha_valor": "2026-12-15",
-      "fecha_operacion": "2026-12-11",
+      "fecha_valor": "2026-12-16",
+      "fecha_operacion": "2026-12-15",
       "moneda": "JPY",
-      "compra": 5.81445786,
-      "venta": 5.82903043
+      "compra": 5.78752862,
+      "venta": 5.8020337
     },
     "ARS": {
-      "fecha_valor": "2026-12-15",
-      "fecha_operacion": "2026-12-11",
+      "fecha_valor": "2026-12-16",
+      "fecha_operacion": "2026-12-15",
       "moneda": "ARS",
-      "compra": 0.57514786,
-      "venta": 0.57658934
+      "compra": 0.57580221,
+      "venta": 0.57724533
     },
     "BRL": {
-      "fecha_valor": "2026-12-15",
-      "fecha_operacion": "2026-12-11",
+      "fecha_valor": "2026-12-16",
+      "fecha_operacion": "2026-12-15",
       "moneda": "BRL",
-      "compra": 163.00424459,
-      "venta": 163.41277654
+      "compra": 162.20061452,
+      "venta": 162.60713235
     },
     "CLP": {
-      "fecha_valor": "2026-12-15",
-      "fecha_operacion": "2026-12-11",
+      "fecha_valor": "2026-12-16",
+      "fecha_operacion": "2026-12-15",
       "moneda": "CLP",
-      "compra": 0.90791971,
-      "venta": 0.9101952
+      "compra": 0.91706549,
+      "venta": 0.9193639
     },
     "COP": {
-      "fecha_valor": "2026-12-15",
-      "fecha_operacion": "2026-12-11",
+      "fecha_valor": "2026-12-16",
+      "fecha_operacion": "2026-12-15",
       "moneda": "COP",
-      "compra": 0.26662376,
-      "venta": 0.26729199
+      "compra": 0.26794512,
+      "venta": 0.26861666
     },
     "UYU": {
-      "fecha_valor": "2026-12-15",
-      "fecha_operacion": "2026-12-11",
+      "fecha_valor": "2026-12-16",
+      "fecha_operacion": "2026-12-15",
       "moneda": "UYU",
-      "compra": 22.5616082,
-      "venta": 22.61815358
+      "compra": 22.55277304,
+      "venta": 22.60929628
     },
     "PEN": {
-      "fecha_valor": "2026-12-15",
-      "fecha_operacion": "2026-12-11",
+      "fecha_valor": "2026-12-16",
+      "fecha_operacion": "2026-12-15",
       "moneda": "PEN",
-      "compra": 270.51007468,
-      "venta": 271.18804479
+      "compra": 269.78818036,
+      "venta": 270.46434121
     },
     "BOB": {
-      "fecha_valor": "2026-12-15",
-      "fecha_operacion": "2026-12-11",
+      "fecha_valor": "2026-12-16",
+      "fecha_operacion": "2026-12-15",
       "moneda": "BOB",
-      "compra": 78.55902805,
-      "venta": 78.75591785
+      "compra": 79.44118741,
+      "venta": 79.64028813
     },
     "MXP": {
-      "fecha_valor": "2026-12-15",
-      "fecha_operacion": "2026-12-11",
+      "fecha_valor": "2026-12-16",
+      "fecha_operacion": "2026-12-15",
       "moneda": "MXP",
-      "compra": 46.92145813,
-      "venta": 47.03905577
+      "compra": 47.1555919,
+      "venta": 47.27377634
     },
     "CUC": {
-      "fecha_valor": "2026-12-15",
-      "fecha_operacion": "2026-12-11",
+      "fecha_valor": "2026-12-16",
+      "fecha_operacion": "2026-12-15",
       "moneda": "CUC",
-      "compra": 937.20920475,
-      "venta": 939.5581
+      "compra": 937.4060115,
+      "venta": 939.7554
     },
     "NIO": {
-      "fecha_valor": "2026-12-15",
-      "fecha_operacion": "2026-12-11",
+      "fecha_valor": "2026-12-16",
+      "fecha_operacion": "2026-12-15",
       "moneda": "NIO",
-      "compra": 26.33534821,
-      "venta": 26.40135159
+      "compra": 26.32467863,
+      "venta": 26.39065527
     },
     "DOP": {
-      "fecha_valor": "2026-12-15",
-      "fecha_operacion": "2026-12-11",
+      "fecha_valor": "2026-12-16",
+      "fecha_operacion": "2026-12-15",
       "moneda": "DOP",
-      "compra": 15.18731493,
-      "venta": 15.22537838
+      "compra": 15.29959215,
+      "venta": 15.337937
     },
     "TTD": {
-      "fecha_valor": "2026-12-15",
-      "fecha_operacion": "2026-12-11",
+      "fecha_valor": "2026-12-16",
+      "fecha_operacion": "2026-12-15",
       "moneda": "TTD",
-      "compra": 139.14884337,
-      "venta": 139.49758733
+      "compra": 139.33528717,
+      "venta": 139.68449841
     },
     "ANG": {
-      "fecha_valor": "2026-12-15",
-      "fecha_operacion": "2026-12-11",
+      "fecha_valor": "2026-12-16",
+      "fecha_operacion": "2026-12-15",
       "moneda": "ANG",
-      "compra": 537.35978713,
-      "venta": 538.70655352
+      "compra": 537.47262857,
+      "venta": 538.81967777
     },
     "GBP": {
       "fecha_valor": "2024-09-13",

@@ -1,8 +1,15 @@
 {
   "moneda": "BOB",
-  "updated_at": "2026-12-16T10:16:04+00:00",
-  "count": 1617,
+  "updated_at": "2026-12-17T01:51:10+00:00",
+  "count": 1618,
   "data": [
+    {
+      "fecha_valor": "2026-12-17",
+      "fecha_operacion": "2026-12-16",
+      "moneda": "BOB",
+      "compra": 79.86075913,
+      "venta": 80.06091141
+    },
     {
       "fecha_valor": "2026-12-16",
       "fecha_operacion": "2026-12-15",

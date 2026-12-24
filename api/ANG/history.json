@@ -1,8 +1,15 @@
 {
   "moneda": "ANG",
-  "updated_at": "2026-12-23T03:32:37+00:00",
-  "count": 1622,
+  "updated_at": "2026-12-24T01:38:05+00:00",
+  "count": 1623,
   "data": [
+    {
+      "fecha_valor": "2026-12-28",
+      "fecha_operacion": "2026-12-23",
+      "moneda": "ANG",
+      "compra": 542.88718737,
+      "venta": 544.24780689
+    },
     {
       "fecha_valor": "2026-12-23",
       "fecha_operacion": "2026-12-22",

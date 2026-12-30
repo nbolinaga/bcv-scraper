@@ -1,8 +1,15 @@
 {
   "moneda": "CUC",
-  "updated_at": "2026-12-29T04:49:46+00:00",
-  "count": 1624,
+  "updated_at": "2026-12-30T02:00:23+00:00",
+  "count": 1625,
   "data": [
+    {
+      "fecha_valor": "2026-12-30",
+      "fecha_operacion": "2026-12-29",
+      "moneda": "CUC",
+      "compra": 948.27028275,
+      "venta": 950.6469
+    },
     {
       "fecha_valor": "2026-12-29",
       "fecha_operacion": "2026-12-28",

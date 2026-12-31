@@ -1,8 +1,15 @@
 {
   "moneda": "UYU",
-  "updated_at": "2026-12-30T03:41:17+00:00",
-  "count": 1625,
+  "updated_at": "2026-12-31T01:48:36+00:00",
+  "count": 1626,
   "data": [
+    {
+      "fecha_valor": "2027-01-04",
+      "fecha_operacion": "2026-12-30",
+      "moneda": "UYU",
+      "compra": 22.87435117,
+      "venta": 22.93168037
+    },
     {
       "fecha_valor": "2026-12-30",
       "fecha_operacion": "2026-12-29",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T01:48:36+00:00",
+  "updated_at": "2026-12-31T03:49:13+00:00",
   "source": "https://www.bcv.org.ve/estadisticas/tipo-cambio-de-referencia-smc",
   "monedas": {
     "EUR": {
@@ -149,19 +149,19 @@
       "compra": 543.77241786,
       "venta": 545.135256
     },
-    "CHF": {
-      "fecha_valor": "2026-12-21",
-      "fecha_operacion": "2026-12-18",
-      "moneda": "CHF",
-      "compra": 1086.84595293,
-      "venta": 1089.56987763
-    },
     "GBP": {
       "fecha_valor": "2026-12-21",
       "fecha_operacion": "2026-12-18",
       "moneda": "GBP",
       "compra": 1207.2813093,
       "venta": 1210.307077
+    },
+    "CHF": {
+      "fecha_valor": "2026-12-21",
+      "fecha_operacion": "2026-12-18",
+      "moneda": "CHF",
+      "compra": 1086.84595293,
+      "venta": 1089.56987763
     }
   }
 }
